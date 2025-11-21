@@ -8,10 +8,17 @@
 		<version>3.5.7</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
+<<<<<<< HEAD
 	<groupId>com.bank</groupId>
 	<artifactId>Bank</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>Bank</name>
+=======
+	<groupId>com.customer</groupId>
+	<artifactId>Customer</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name>Customer</name>
+>>>>>>> Customer
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
